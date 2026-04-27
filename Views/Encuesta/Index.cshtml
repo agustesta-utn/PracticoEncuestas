@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Resultados";
+}
+
+<div class="container mt-4">
+    
+    <h2 class="mb-4"> Resultados </h2>
+
+    <div class="card p-3 mb-3">
+        <p><strong>Martes: </strong>@ViewBag.Martes votos</p>
+        <p><strong>Miercoles: </strong>@ViewBag.Miercoles votos</p>
+    </div>
+
+    <a asp-action="Votar" class="btn btn-primary">Votar</a>
+    <a asp-action="Detalle" class="btn btn-secondary">Detalle</a>
+
+</div>

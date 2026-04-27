@@ -1,0 +1,35 @@
+﻿@model VotoViewModel
+
+<div class="container mt-4">
+
+    <h2 class="mb-4">Votar</h2>
+
+    <form asp-action="Votar" method="post" class="card p-4 shadow">
+        <div class="mb-3">
+            <label class="form-label">Legajo</label>
+            <input asp-for="Legajo" class="form-control"/>
+            <span asp-validation-for="Legajo" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input asp-for="Nombre" class="form-control"/>
+            <span asp-validation-for="Nombre" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Dia</label>
+            <select asp-for="DiaSeleccionado" class="form-select">
+                <option value="">Seleccione</option>
+                <option value="Martes">Martes</option>
+                <option value="Miercoles">Miercoles</option>
+            </select>
+            <span asp-validation-for="DiaSeleccionado" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-success"> Votar </button>
+        <div asp-validation-summary="All" class="mt-3 text-danger"></div>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,27 @@
+﻿@model List<Voto>
+
+<div class="container mt-4">
+    
+    <h2 class="mb-4">Detalle de votos</h2>
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Legajo</th>
+                <th>Nombre</th>
+                <th>Dia</th>
+            </tr>
+        </thead>
+
+        @foreach (var v in Model)
+        {
+            <tr>
+                <td>@v.Alumno.Legajo</td>
+                <td>@v.Alumno.Nombre</td>
+                <td>@v.DiaSeleccionado</td>
+            </tr>
+        }
+    </table>
+
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>
